@@ -1,0 +1,11 @@
+{
+  "name": "IntervuePrep — AI Mock Interview & Resume Studio",
+  "description": "Intelligent mock interview and resume analysis platform powered by NLP, TF-IDF similarity scoring, and Google Gemini AI.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

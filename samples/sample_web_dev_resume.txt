@@ -1,0 +1,33 @@
+MAYA PATEL
+Austin, TX · maya.patel@example.com · linkedin.com/in/mayapatel-dev
+
+SUMMARY
+Full-Stack Software & Web Developer with 1.5 years of experience shipping accessible React, TypeScript, Node.js, and PostgreSQL web applications with automated CI/CD and performance monitoring.
+
+EDUCATION
+B.S. in Software Engineering — University of Texas at Dallas (2021–2025)
+
+TECHNICAL SKILLS
+Languages: TypeScript, JavaScript (ES6+), Python, HTML5, CSS3, SQL
+Frameworks & Libraries: React, Next.js, Node.js, Express, Tailwind CSS, Prisma
+Databases & Cloud: PostgreSQL, Redis, SQLite, Docker, GitHub Actions, Vercel
+
+WORK & INTERNSHIP EXPERIENCE
+Junior Full-Stack Developer — Meridian Cloud Tools (Jun 2025 – Present)
+- Designed and maintained RESTful APIs in Express and PostgreSQL serving 12,000+ monthly active workspace users.
+- Reduced client bundle size by 28% through route-level code splitting and optimized image delivery.
+- Implemented role-based access control (RBAC) and JWT/cookie session authentication with unit and integration tests.
+
+Software Engineering Intern — CivicFlow Systems (May 2024 – Aug 2024)
+- Built reusable accessible React form workflows and dashboard tables, cutting data-entry errors by 22%.
+- Wrote SQL migrations and indexed query endpoints, bringing p95 response time from 410ms down to 135ms.
+
+PROJECTS
+1. Real-Time Collaborative Sprint Board
+- Built a multi-user kanban and issue tracker using React, WebSockets, and SQLite persistence with optimistic UI updates.
+
+2. API Uptime & Latency Monitor
+- Created a scheduled Node.js health-check worker storing response time percentiles and alerting webhooks on SLA breaches.
+
+SOFT SKILLS
+Agile communication, code review mentorship, incident debugging, user-centered design thinking.

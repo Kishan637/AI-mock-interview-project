@@ -1,0 +1,36 @@
+AARAV SHARMA
+Bengaluru, India · aarav.sharma@example.com · github.com/aaravsharma-ml
+
+PROFESSIONAL SUMMARY
+Final-year Computer Science undergraduate and AI/ML Engineering Intern with hands-on experience building NLP pipelines, transformer fine-tuning workflows, and production REST APIs using Python, FastAPI, Scikit-learn, and PyTorch.
+
+EDUCATION
+B.Tech in Computer Science & Engineering — National Institute of Technology (2022–2026)
+CGPA: 8.84 / 10.0
+
+TECHNICAL SKILLS
+Languages: Python, SQL, TypeScript, C++
+ML & NLP: Scikit-learn, PyTorch, Hugging Face Transformers, TF-IDF, SpaCy, Pandas, NumPy
+Backend & Tools: Flask, FastAPI, Docker, PostgreSQL, Git, Linux, AWS EC2
+
+INTERNSHIP EXPERIENCE
+Machine Learning Intern — FinSight Analytics (May 2025 – Aug 2025)
+- Built a customer support ticket classification pipeline using TF-IDF vectorization and Logistic Regression, improving triage accuracy from 74% to 89% across 45,000 tickets.
+- Deployed batch inference jobs in Docker containers with automated evaluation metrics logging.
+- Collaborated with product engineers in weekly sprint reviews to reduce inference latency by 32%.
+
+PROJECTS
+1. Intelligent Document Q&A Engine
+- Developed a retrieval-augmented generation (RAG) workflow indexing technical PDFs with dense embeddings and cosine similarity search.
+- Exposed query and citation endpoints via Flask and built an evaluation harness tracking faithfulness and latency.
+
+2. Credit Risk Scoring Pipeline
+- Engineered 18 domain features from imbalanced tabular transaction records using Pandas and Scikit-learn pipelines.
+- Trained XGBoost and Random Forest classifiers with stratified k-fold cross-validation, achieving 0.91 ROC-AUC.
+
+CERTIFICATIONS
+- Deep Learning Specialization (Coursera)
+- AWS Certified Cloud Practitioner
+
+SOFT SKILLS
+Analytical problem solving, technical documentation, cross-team collaboration, structured stakeholder communication.
